@@ -15,12 +15,14 @@ FallenSnip reads the screen in its native FP16 format (DXGI Desktop Duplication)
 ## Features
 
 - **One key** (PrtScn by default, or any key / combination you like, e.g. Pause), or a click on the tray icon.
+- **Win+Shift+S, if you want it:** an opt-in setting takes the combination over from Snipping Tool (through a keyboard hook that only watches for Win+Shift+S; off by default because some antivirus programs dislike hooks).
 - **Snip modes:** Rectangle, Window (click a window) and Full screen. The screen freezes and dims in about 0.1 s.
 - **Editor:** pen, highlighter, shapes (rectangle, ellipse, arrow, line), eraser, crop, undo / redo, zoom. Click a tool again for its color and size.
 - **Copied automatically**, together with every edit you make. Save as PNG (Ctrl+S) to your folder, or Save as PNG / JPG.
 - Optional quick mode without the editor: select and it's on the clipboard.
+- **Updates itself** from this page: it checks at start and every 6 hours, installs with one click and verifies the download (SHA-256).
 - Multiple monitors, mixed DPI, start with Windows, Romanian and English UI.
-- No installer, no account, no upload, no telemetry. One exe.
+- No installer, no account, no upload, no telemetry (the only request it makes is the update check to GitHub, which you can turn off). One exe.
 
 ![Snip](screenshots/overlay-sel.png)
 
@@ -51,6 +53,7 @@ If the key doesn't respond, another program owns it (Lightshot, Greenshot, Share
 
 ## Version history
 
+- **1.1.0** (2026-12-06): optional Win+Shift+S, automatic updates from GitHub, the capture stays fast when the app sits in the background.
 - **1.0.0** (2026-12-06): first public release.
 
 ## License
