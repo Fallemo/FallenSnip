@@ -53,6 +53,7 @@ If the key doesn't respond, another program owns it (Lightshot, Greenshot, Share
 
 ## Version history
 
+- **1.2.1** (2026-12-06): fixed upside-down snips on portrait monitors; clearer "key is taken" message that names the likely owner, and the key is taken over automatically once free.
 - **1.2.0** (2026-12-06): every snip is saved automatically with Windows-style names; Ctrl+S updates the same file.
 - **1.1.0** (2026-12-06): optional Win+Shift+S, automatic updates from GitHub, the capture stays fast when the app sits in the background.
 - **1.0.0** (2026-12-06): first public release.
