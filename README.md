@@ -46,13 +46,14 @@ If the key doesn't respond, another program owns it (Lightshot, Greenshot, Share
 | Snip | Esc, right-click | Cancel |
 | Editor | P / H / R / E / C | Pen / Highlighter / Shapes / Eraser / Crop |
 | Editor | Ctrl+Z / Ctrl+Y | Undo / Redo |
-| Editor | Ctrl+C / Ctrl+S / Ctrl+Shift+S | Copy / Save edits into the snip's file / Save as |
+| Editor | Ctrl+C / Ctrl+S / Ctrl+Shift+S | Copy (and close, like Windows; optional) / Save edits into the snip's file / Save as |
 | Editor | Ctrl+N | New snip |
 | Editor | Ctrl+wheel, Ctrl+0, Ctrl+1 | Zoom, fit, 100% |
 | Editor | Shift (shapes) | Square, circle, 45° lines |
 
 ## Version history
 
+- **1.2.2** (2026-12-09): Copy closes the editor, like Windows (optional).
 - **1.2.1** (2026-12-06): fixed upside-down snips on portrait monitors; clearer "key is taken" message that names the likely owner, and the key is taken over automatically once free.
 - **1.2.0** (2026-12-06): every snip is saved automatically with Windows-style names; Ctrl+S updates the same file.
 - **1.1.0** (2026-12-06): optional Win+Shift+S, automatic updates from GitHub, the capture stays fast when the app sits in the background.
